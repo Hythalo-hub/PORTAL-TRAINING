@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --verde: #10b981;
+    --verde-escuro: #047857;
+    --verde-claro: #d1fae5;
+    --azul-escuro: #071a2b;
+    --texto: #1e293b;
+    --cinza: #64748b;
+    --borda: #e2e8f0;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background:
+        radial-gradient(circle at top left, rgba(16, 185, 129, .18), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(14, 165, 233, .12), transparent 32%),
+        #f1f5f9;
+    color: var(--texto);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.cartao {
+    position: relative;
+    width: min(100%, 980px);
+    padding: 36px;
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, .96);
+    box-shadow: 0 22px 50px rgba(15, 23, 42, .12);
+    backdrop-filter: blur(12px);
+}
+
+.login {
+    max-width: 460px;
+}
+
+h1, h2, p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: var(--azul-escuro);
+    font-size: clamp(28px, 5vw, 42px);
+}
+
+h2 {
+    color: var(--azul-escuro);
+}
+
+.etiqueta {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    font-weight: 800;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+}
+
+label {
+    display: block;
+    margin: 18px 0 7px;
+    color: var(--azul-escuro);
+    font-weight: 700;
+}
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+    color: var(--texto);
+    font: inherit;
+    transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--verde);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, .12);
+}
+
+button, .botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--verde), var(--verde-escuro));
+    color: white;
+    font: inherit;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 10px 22px rgba(5, 150, 105, .22);
+    transition: transform .2s, box-shadow .2s;
+}
+
+button:hover, .botao:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 26px rgba(5, 150, 105, .28);
+}
+
+button:active, .botao:active {
+    transform: translateY(0);
+}
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 14px;
+    margin: 28px 0;
+}
+
+.indicador {
+    padding: 20px;
+    border: 1px solid #d1fae5;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #f0fdf4, #ecfdf5);
+    color: var(--cinza);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.indicador strong {
+    display: block;
+    margin-top: 8px;
+    color: var(--verde-escuro);
+    font-size: 32px;
+    line-height: 1;
+}
+
+.tabela {
+    overflow-x: auto;
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    background: white;
+}
+
+table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--borda);
+}
+
+th {
+    background: var(--azul-escuro);
+    color: white;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #f0fdf4;
+}
+
+tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.ok {
+    color: #087443;
+    font-weight: 800;
+}
+
+.alerta {
+    color: #b42318;
+    font-weight: 800;
+}
+
+#mensagem {
+    min-height: 24px;
+    margin: 14px 0 0;
+    color: var(--verde-escuro);
+}
+
+@media (max-width: 600px) {
+    body {
+        align-items: start;
+        padding: 12px;
+    }
+
+    .cartao {
+        padding: 22px 16px;
+        border-radius: 18px;
+    }
+
+    .resumo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .indicador {
+        padding: 16px;
+    }
+
+    .indicador strong {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha ficha de treino</title>
+  <link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Portal de treino</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>Matrícula {{MATRICULA}}</p>
+    <section class="resumo">
+      <div class="indicador">Treinos<strong>{{TOTAL_TREINOS}}</strong></div>
+      <div class="indicador">Exercícios<strong>{{TOTAL_EXERCICIOS}}</strong></div>
+      <div class="indicador">Séries<strong>{{TOTAL_SERIES}}</strong></div>
+    </section>
+    <h2>Minha divisão de treino</h2>
+    <div class="tabela">
+      <table>
+        <thead>
+            <tr>
+                <th>Treino</th>
+                {{COLUNAS_EXERCICIOS}}
+                <th>Séries</th>
+                <th>Total de séries</th>
+                <th>Descanso</th>
+            </tr>
+        </thead>
+        <tbody>{{TREINOS}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>

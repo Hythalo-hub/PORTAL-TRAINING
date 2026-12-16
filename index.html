@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal do Estudante</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="cartao login">
+    <p class="etiqueta">Portal de treino</p>
+    <h1>Acesso ao Treino</h1>
+    <p>Consulte sua divisão de treino.</p>
+    <form action="/login" method="POST">
+      <label for="matricula">Matrícula</label>
+      <input id="matricula" name="matricula" required>
+      <label for="senha">Senha</label>
+      <input id="senha" name="senha" type="password" required>
+      <button type="submit">Acessar portal</button>
+    </form>
+    <p id="mensagem" role="status"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,197 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Hythalo",
+        "curso": "Para chegar no físico desejado é necessario disciplina",
+        "modulo": 4,
+        "treinos": [
+            {
+                "nome": "Peito",
+                "exercicio1": "Supino reto",
+                "exercicio2": "Supino Inclinado",
+                "exercicio3": "Crucifixo com halteres",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Costa ",
+                "exercicio1": "Puxada alta",
+                "exercicio2": "Barra fixa",
+                "exercicio3": "Remada curvada",
+                "descanso": "20s",
+                "serie": 3
+            },
+            {
+                "nome": "Perna completa",
+                "exercicio1": "Agachamento livre",
+                "exercicio2": "Leg press",
+                "exercicio3": "Cadeira extensora",
+                "descanso": "30s",
+                "serie": 3
+            },
+            {
+                "nome": "Biceps",
+                "exercicio1": "Rosca Direta",
+                "exercicio2": "Rosca Martelo",
+                "exercicio3": "Rosca concentrada",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Triceps",
+                "exercicio1": "Tríceps Testa",
+                "exercicio2": "Tríceps francês",
+                "exercicio3": "Tríceps pulley",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Ombros",
+                "exercicio1": "Desenvolvimento com halteres",
+                "exercicio2": "Elevação lateral",
+                "exercicio3": "Crucifixo inverso",
+                "descanso": "60s",
+                "serie": 3
+            },
+            {
+                "nome": "Abdômen",
+                "exercicio1": "Abdominal crunch",
+                "exercicio2": "Elevação de pernas",
+                "exercicio3": "Prancha",
+                "descanso": "30s",
+                "serie": 3
+            }
+        ]
+    },
+    {
+        "matricula": "2026002",
+        "senha": "654321",
+        "nome": "Pedro Henrique",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "treinos": [
+            {
+                "nome": "Peito",
+                "exercicio1": "Supino reto",
+                "exercicio2": "Supino Inclinado",
+                "exercicio3": "Crucifixo com halteres",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Costa ",
+                "exercicio1": "Puxada alta",
+                "exercicio2": "Barra fixa",
+                "exercicio3": "Remada curvada",
+                "descanso": "20s",
+                "serie": 3
+            },
+            {
+                "nome": "Perna completa",
+                "exercicio1": "Agachamento livre",
+                "exercicio2": "Leg press",
+                "exercicio3": "Cadeira extensora",
+                "descanso": "30s",
+                "serie": 3
+            },
+            {
+                "nome": "Biceps",
+                "exercicio1": "Rosca Direta",
+                "exercicio2": "Rosca Martelo",
+                "exercicio3": "Rosca concentrada",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Triceps",
+                "exercicio1": "Tríceps Testa",
+                "exercicio2": "Tríceps francês",
+                "exercicio3": "Tríceps pulley",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Ombros",
+                "exercicio1": "Desenvolvimento com halteres",
+                "exercicio2": "Elevação lateral",
+                "exercicio3": "Crucifixo inverso",
+                "descanso": "60s",
+                "serie": 3
+            },
+            {
+                "nome": "Abdômen",
+                "exercicio1": "Abdominal crunch",
+                "exercicio2": "Elevação de pernas",
+                "exercicio3": "Prancha",
+                "descanso": "30s",
+                "serie": 3
+            }
+        ]
+    },
+    {
+        "matricula": "2026003",
+        "senha": "abc123",
+        "nome": "Ana Costa",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "treinos": [
+            {
+                "nome": "Peito ",
+                "exercicio1": "Supino reto",
+                "exercicio2": "Supino Inclinado",
+                "exercicio3": "Crucifixo com halteres",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Costa ",
+                "exercicio1": "Puxada alta",
+                "exercicio2": "Barra fixa",
+                "exercicio3": "Remada curvada",
+                "descanso": "20s",
+                "serie": 3
+            },
+            {
+                "nome": "Perna completa",
+                "exercicio1": "Agachamento livre",
+                "exercicio2": "Leg press",
+                "exercicio3": "Cadeira extensora",
+                "descanso": "30s",
+                "serie": 3
+         },
+         {
+                "nome": "Biceps",
+                "exercicio1": "Rosca Direta",
+                "exercicio2": "Rosca Martelo",
+                "exercicio3": "Rosca concentrada",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Triceps",
+                "exercicio1": "Tríceps Testa",
+                "exercicio2": "Tríceps francês",
+                "exercicio3": "Tríceps pulley",
+                "descanso": "10s",
+                "serie": 3
+            },
+            {
+                "nome": "Ombros",
+                "exercicio1": "Desenvolvimento com halteres",
+                "exercicio2": "Elevação lateral",
+                "exercicio3": "Crucifixo inverso",
+                "descanso": "60s",
+                "serie": 3
+            },
+            {
+                "nome": "Abdômen",
+                "exercicio1": "Abdominal crunch",
+                "exercicio2": "Elevação de pernas",
+                "exercicio3": "Prancha",
+                "descanso": "30s",
+                "serie": 3
+            }
+        ]
+    }
+]
